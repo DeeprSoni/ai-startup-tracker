@@ -3656,5 +3656,137 @@ window.COMPANIES = [
     verdict: "pass",
     verdict_rationale: "A large raise and a real, revenue-generating back-office service business, but by the thesis's own explicit scoring cues this reads as the overhyped pattern rather than a genuine AI-native, regulated-decision-point fintech — AI is a feature layered onto an existing human-plus-software service model, not the architecture itself, and every traction figure disclosed is a company self-report with no independent verification.",
     last_updated: "2026-11-23"
+  },
+  {
+    id: "whitematter",
+    name: "WhiteMatter",
+    category: "agent-infrastructure",
+    category_label: "Agent Infrastructure",
+    subcategory: "Security / governance (guardrails)",
+    stage: "Series A",
+    website: "https://whitematter.io",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Vidit Arora (Founder/CEO); company rebranded from Quilr/QuilrAI, which emerged from stealth in April 2025 with a Crew Capital-led seed.",
+    product_wedge: "A dedicated 'Guardian' security agent assigned to every enterprise AI agent, covering the full agent lifecycle from pre-production governance through real-time runtime action control — targeting prompt injection, jailbreaks, and autonomous agent abuse, not just post-incident log review.",
+    funding_history: [
+      { date: "2025-04", event: "Seed (emerged from stealth as Quilr)", valuation: null, lead: "Crew Capital" },
+      { date: "2026-11-10", event: "$20M Series A", valuation: null, lead: "Blumberg Capital", other_investors: "Crew Capital, Sprout & Oak (follow-on); total raised $24M" }
+    ],
+    disclosed_traction: [
+      { date: "2026-11", metric: "revenue growth", value: "Company reports 5x revenue growth in six months and ~200% net revenue retention with zero customer churn — company-reported, not independently verified" },
+      { date: "2026-11", metric: "named customers", value: "Alter Domus, Sentara Health, Concentrix, New American Funding (per single-source press report)" }
+    ],
+    qualitative_signal: [
+      { date: "2026-11-10", note: "Rebrand from QuilrAI to WhiteMatter coincided with the Series A and a positioning shift to 'first agent-native company' covering the full agent lifecycle; this is the fifth agent-security/governance company logged in this tracker (after Zenity, Onyx Security, Straiker, Hush Security), signaling a heavily crowded sub-niche within agent infrastructure." }
+    ],
+    thesis_fit: "Moderate — solves a named production failure mode (credential/action abuse across the agent lifecycle) with real revenue growth and named customers, matching theses.md's high-fit cue, but security/governance guardrails is now the single most-represented sub-niche in this tracker's agent-infrastructure category, and theses.md explicitly flags fragmented sub-categories as likely to consolidate.",
+    verdict: "revisit",
+    verdict_rationale: "Real evidence (5x revenue growth in six months, named enterprise customers, zero churn) clears the bar for a credible production tool, but WhiteMatter is the fifth security/governance guardrails company logged in this tracker and its differentiation from Zenity/Onyx Security/Straiker/Hush Security isn't yet clear from public coverage — worth a differentiation check before upgrading to watch.",
+    last_updated: "2026-11-30"
+  },
+  {
+    id: "shackleton-ai",
+    name: "Shackleton AI",
+    category: "vertical-saas-ai-native",
+    category_label: "Vertical SaaS — AI-native",
+    subcategory: "Construction (agentic operating system)",
+    stage: "Seed",
+    website: "https://shackleton.ai",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Michael Ragheb, Hassan Yasin, and Olexandr Kaltsev, co-founders; built the platform inside Ernest, the general contracting business they ran (reported to have grown it to $35M in revenue) before spinning the software out as Shackleton AI. Based in New York.",
+    product_wedge: "An agentic operating system spanning the full construction project lifecycle — site selection, preconstruction, project/field management, finance, communications, and turnover — built by operators who ran a real general-contracting business, not a generic enterprise AI tool retrofitted to construction.",
+    funding_history: [
+      { date: "2026-11-04", event: "$5M Seed", valuation: null, lead: "Battery Ventures", other_investors: "Brick & Mortar Ventures, Trust Ventures, Correlation Ventures, Motivate Partners, Thayer Investment Partners, Act One Ventures, Brainstorm Ventures, Silence VC" }
+    ],
+    disclosed_traction: [
+      { date: "2026-11", metric: "project value managed", value: "Company claims the platform manages $1B+ in project value across 15+ states — reflects construction activity managed through the platform, not company revenue; company-reported, not independently verified" },
+      { date: "2026-11", metric: "named customers", value: "Red Lobster, Dog Haus, Pepper Lunch (per press coverage)" }
+    ],
+    qualitative_signal: [
+      { date: "2026-11-04", note: "Emerged from stealth; Battery Ventures GP Michael Brown called construction 'one of the least digitized sectors in the economy' — construction is explicitly named in theses.md as an 'open window' vertical worth extra sourcing attention." }
+    ],
+    thesis_fit: "High — hits theses.md's explicit 'open window' vertical callout (construction) directly, founding team has real operating experience running a GC business rather than only technical backgrounds, and the full-lifecycle ambition (not a single point task) aligns with the thesis's 'owns a full end-to-end workflow' criterion.",
+    verdict: "watch",
+    verdict_rationale: "Operator-founders who ran a real contracting business to $35M in revenue before building this gives unusually credible domain-expertise signal for a seed-stage pick, and the multi-stage workflow ambition plus a strong infra-focused lead (Battery Ventures) fit the construction 'open window' thesis well — but it's a $5M seed with no disclosed company revenue and only self-reported project-value figures, so still early; track for a Series A or revenue update.",
+    last_updated: "2026-11-30"
+  },
+  {
+    id: "pliant",
+    name: "Pliant",
+    category: "ai-native-fintech",
+    category_label: "AI-native fintech",
+    subcategory: "Agentic B2B payments infrastructure",
+    stage: "Series C",
+    website: "https://getpliant.com",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Malte Rau (CEO) and Fabian Terner (CPO), co-founders with backgrounds in fintech and banking; founded 2020 in Berlin.",
+    product_wedge: "Regulated B2B card-issuing and payments infrastructure now opened directly to AI agents via MCP — Claude, ChatGPT, and in-house agents connect to its payment rails with built-in permissions, controls, and auditability, rather than agents operating outside the regulated rail.",
+    funding_history: [
+      { date: "2025-04", event: "$40M Series B", valuation: null, lead: "unconfirmed" },
+      { date: "2026-11-04", event: "$80M Series C (oversubscribed)", valuation: null, lead: "Seaya Nova, Speedinvest (co-led)", other_investors: "Illuminate Financial, Motive Partners, Molten Ventures" }
+    ],
+    disclosed_traction: [
+      { date: "2026-11", metric: "ARR", value: "Company states it has surpassed $100M ARR" }
+    ],
+    qualitative_signal: [
+      { date: "2026-11-04", note: "Series C proceeds earmarked for US/Canada expansion and further agentic-payment capability build-out — directly targets theses.md's 'agent-first execution/brokerage infrastructure' sub-thread, applied to B2B card/payments rather than brokerage." }
+    ],
+    thesis_fit: "High — theses.md's fintech high-fit cue is AI sitting at a regulated decision point (execution) with real compliance sophistication as the moat; Pliant is a regulated card-issuing/payments platform (not a thin chat wrapper) opening that regulated rail to agents with permissions and auditability, squarely on the newest, least-crowded agentic-payments sub-thread.",
+    verdict: "watch",
+    verdict_rationale: "$100M+ ARR and an $80M Series C from credible fintech-focused investors make this one of the most-evidenced agentic-payments picks sourced to date, with a genuine regulatory/compliance moat (licensed card issuing) rather than a feature bolt-on — strong thesis fit and real scale, worth tracking as a category comp alongside Alpaca and Natural.",
+    last_updated: "2026-11-30"
+  },
+  {
+    id: "firmly",
+    name: "Firmly",
+    category: "ai-native-fintech",
+    category_label: "AI-native fintech",
+    subcategory: "Agentic commerce / merchant checkout integration",
+    stage: "Series A",
+    website: "https://firmly.ai",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Kumar Senthil, co-founder/CEO — sources disagree on prior background (one says he built Samsung's e-commerce platform, another describes him as a former Microsoft and Groupon executive); company reportedly spent five years in stealth before launch.",
+    product_wedge: "A no-code platform ('Firmly Connect') that lets merchants plug their existing catalog, pricing, inventory, and checkout directly into AI shopping agents and marketplaces (e.g. ChatGPT, Perplexity) without ceding the customer or payment relationship to a browser agent; also launched 'Ask Agent' for on-site AI-assisted checkout.",
+    funding_history: [
+      { date: "2026-11-06", event: "$15M Series A", valuation: null, lead: "Squarepoint Capital", other_investors: "JPMorgan Payments, Mastercard, Samsung Next, ARK Invest (per one source); total funding ~$20M" }
+    ],
+    disclosed_traction: [
+      { date: "2026-11", metric: "ARR / customer count", value: "Not disclosed in public sources found" },
+      { date: "2025-03", metric: "named integration", value: "Perplexity integrated Firmly's checkout technology into its commerce flow" }
+    ],
+    qualitative_signal: [
+      { date: "2026-11-06", note: "Strategic participation from J.P. Morgan Payments and Mastercard is a notable credibility signal from incumbent payments players betting on agentic commerce as a category." }
+    ],
+    thesis_fit: "Low-to-moderate — theses.md's fintech high-fit cue is AI sitting at a regulated decision point (underwriting/risk/execution/compliance); Firmly sits at catalog/checkout integration for merchants, closer to commerce-enablement tooling than a regulated financial decision, and theses.md explicitly flags 'generic AI copilot... that doesn't touch the actual decision' as overhyped — Firmly's wedge is adjacent to, not squarely inside, that criterion.",
+    verdict: "revisit",
+    verdict_rationale: "Strong strategic-investor signal (JPMorgan Payments, Mastercard, Samsung Next) and a real Perplexity integration show commercial traction, but no revenue or customer-count figures are disclosed, and the core product — connecting merchant catalogs/checkout to AI shopping agents — reads closer to a commerce/checkout integration layer than a regulated underwriting/risk/execution decision, making thesis fit weaker than this week's other fintech picks; revisit once revenue or customer-count data surfaces.",
+    last_updated: "2026-11-30"
+  },
+  {
+    id: "mural-pay",
+    name: "Mural (Mural Pay)",
+    category: "ai-native-fintech",
+    category_label: "AI-native fintech",
+    subcategory: "Agentic payments & stablecoin treasury infrastructure",
+    stage: "Series A",
+    website: "https://muralpay.com",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Sinclair Toffa (CEO) and Chris Fernandes (COO), both former Palantir engineers; founded 2022 in New York, with offices in Denver, Bogotá, and Mexico City. Note: unrelated to the digital-whiteboard company also named 'Mural' (mural.co).",
+    product_wedge: "Combined fiat and stablecoin business accounts plus cross-border payment rails, explicitly positioned to let non-human participants — AI agents and autonomous payment flows — hold and move funds; framed by its lead investor as a bet on an emerging 'bot economy' of AI-agent payment participants, distinct from pure stablecoin-rail plays.",
+    funding_history: [
+      { date: "unconfirmed", event: "~$5.6M seed", valuation: null, lead: "unconfirmed", other_investors: "Galaxy Ventures, Digital Currency Group, Palumni (Palantir alumni fund)" },
+      { date: "2026-10-20", event: "$15M Series A", valuation: null, lead: "Tether", other_investors: "North Island Ventures; total funding $28M, valuation not disclosed" }
+    ],
+    disclosed_traction: [
+      { date: "2026-10", metric: "payment volume", value: "Company states it has processed $2.1B in payments across 128 countries since its API launched in 2025 — company-reported, not independently verified" },
+      { date: "2026-10", metric: "named customers", value: "Deel, Opera (per press coverage)" }
+    ],
+    qualitative_signal: [
+      { date: "2026-10-20", note: "Tether's lead investment was explicitly framed as a bet on AI-agent payments / the 'bot economy'; Dealroom cautioned separately that banks are still working through agent identity, authorization, fraud, and liability frameworks, so regulatory uncertainty remains real." }
+    ],
+    thesis_fit: "Moderate-to-high — sits at an actual funds-custody/movement decision point (holding and moving money for agent-driven flows), which matches theses.md's regulated-execution high-fit cue better than catalog/checkout plays; real processed-payment volume ($2.1B) and named enterprise clients (Deel, Opera) are genuine traction signals, though the 'agent economy' framing is still largely aspirational and stablecoin-rail regulatory treatment is unsettled.",
+    verdict: "watch",
+    verdict_rationale: "Real processed volume and named clients (Deel, Opera) plus a well-capitalized, thematically-aligned lead investor (Tether) put this ahead of most seed/Series A agentic-payments bets sourced so far, and the funds-custody/movement wedge sits closer to a genuine regulated decision point than commerce-integration plays — but the 'bot economy' narrative is ahead of actual agent-initiated volume disclosed, and total funding ($28M) is still modest for the ambition; track for agent-specific usage data.",
+    last_updated: "2026-11-30"
   }
 ];

@@ -1,6 +1,6 @@
-# Company Tracker — 138 companies
+# Company Tracker — 143 companies
 
-Full structured records live in WorkNode (source of truth — each has a dated changelog you can extend over time). This file is a quick-reference mirror, last synced 2026-11-23.
+Full structured records live in WorkNode (source of truth — each has a dated changelog you can extend over time). This file is a quick-reference mirror, last synced 2026-11-30.
 
 | Company | Category | Stage | Last valuation | Latest disclosed ARR | Verdict |
 |---|---|---|---|---|---|
@@ -143,6 +143,11 @@ Full structured records live in WorkNode (source of truth — each has a dated c
 | [Agave](https://www.useagave.com) | Vertical SaaS AI-native — construction financial back-office | Series A | unconfirmed | n/a (600+ contractors per company; no ARR disclosed) | Watch — best fit yet for theses.md's "open window" construction vertical |
 | [Griffin](https://www.griffin.com) | AI-native fintech — agent-first embedded banking (BaaS + stablecoins) | Series B | ~$100M (Nov 2026) | n/a (80+ customers, ~10M payments/yr per single source) | Watch — real UK banking licence moat plus a concrete agentic-banking (MCP) wedge |
 | [Collective](https://www.collective.com) | AI-native fintech — SMB/solopreneur financial back-office bundle | Series B | unconfirmed | n/a (company claims ~120% YoY ARR growth) | Pass — matches theses.md's own "overhyped" pattern: AI layered on a service bundle, not at a regulated decision point |
+| [WhiteMatter](https://whitematter.io) | Agent infrastructure — security/governance (guardrails) | Series A | unconfirmed | n/a ($24M total raised; company claims 5x revenue growth in 6mo, zero churn) | Revisit — real growth, but 5th agent-security/governance pick logged, differentiation unclear |
+| [Shackleton AI](https://shackleton.ai) | Vertical SaaS AI-native — construction (agentic operating system) | Seed | unconfirmed | n/a ($5M seed Nov 2026; $1B+ project value managed per company) | Watch — operator-founders (ran a GC to $35M revenue), direct hit on construction "open window" |
+| [Pliant](https://getpliant.com) | AI-native fintech — agentic B2B payments infrastructure | Series C | unconfirmed | $100M+ ARR (Nov 2026, company-reported) | Watch — regulated card-issuing rail opened to AI agents via MCP, strong ARR and fintech-focused syndicate |
+| [Firmly](https://firmly.ai) | AI-native fintech — agentic commerce/merchant checkout integration | Series A | unconfirmed | n/a (no ARR/customers disclosed; JPMorgan Payments & Mastercard strategic backers) | Revisit — strong strategic backing, but wedge is checkout integration, not a regulated decision point |
+| [Mural (Mural Pay)](https://muralpay.com) | AI-native fintech — agentic payments/stablecoin treasury infra | Series A | unconfirmed | n/a ($2.1B payments processed per company; clients Deel, Opera) | Watch — real funds-custody/movement wedge and processed volume, Tether-led on the "bot economy" thesis |
 
 **Note on the observability/eval sub-category:** 3 comparable companies (Langfuse, Helicone, Galileo) were acquired in 2026 (by ClickHouse, Mintlify, and Cisco respectively). Braintrust and Arize AI are being tracked as the two most likely independent survivors — worth flagging as a risk in any future memo on either.
 
