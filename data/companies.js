@@ -3788,5 +3788,139 @@ window.COMPANIES = [
     verdict: "watch",
     verdict_rationale: "Real processed volume and named clients (Deel, Opera) plus a well-capitalized, thematically-aligned lead investor (Tether) put this ahead of most seed/Series A agentic-payments bets sourced so far, and the funds-custody/movement wedge sits closer to a genuine regulated decision point than commerce-integration plays — but the 'bot economy' narrative is ahead of actual agent-initiated volume disclosed, and total funding ($28M) is still modest for the ambition; track for agent-specific usage data.",
     last_updated: "2026-11-30"
+  },
+  {
+    id: "arva-ai",
+    name: "Arva AI",
+    category: "ai-native-fintech",
+    category_label: "AI-native fintech",
+    subcategory: "Bank compliance / back-office AI agents (financial crime, onboarding, payments, lending)",
+    stage: "Series A",
+    website: "https://arva.ai",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Rhim Shah (co-founder/CEO) and Oli Wales (co-founder/CTO); founded 2024, YC S24 batch.",
+    product_wedge: "Proprietary AI models (Arva Intel) and agents that execute financial-crime compliance, KYB onboarding, payment-operations, and lending work end-to-end inside banks/fintechs — bank staff set policy and oversee outcomes rather than reviewing every case, a step beyond assistive copilot tooling.",
+    funding_history: [
+      { date: "2026-11-17", event: "$20M Series A", valuation: null, lead: "Arthur Ventures", other_investors: "Y Combinator, Gradient Ventures (continuing)" }
+    ],
+    disclosed_traction: [
+      { date: "2026-11", metric: "named deployments", value: "Live at a top-10 US bank, an S&P 500 payments institution, and Wise, per press coverage — not independently verified" },
+      { date: "2026-11", metric: "model accuracy", value: "Arva Intel reported to outperform general-purpose models by 13% in accuracy testing — company-reported, not independently verified" }
+    ],
+    qualitative_signal: [
+      { date: "2026-09", note: "Launched Arva Research, an internal arm building custom banking-workflow models." },
+      { date: "2026-11-17", note: "Axios first reported the Series A; Arva AI separately partnered with FairPlay on agentic-AI fair-lending tooling per Finovate." }
+    ],
+    thesis_fit: "High — AI sits directly at regulated decision points (financial-crime compliance, onboarding, payment operations, lending), matching theses.md's fintech high-fit cue; real bank/payments-company deployments (even if company-reported) are an uncommonly concrete signal at Series A.",
+    verdict: "watch",
+    verdict_rationale: "Best regulated-decision-point fit sourced this week — compliance/onboarding/lending agents deployed at named-tier institutions (top-10 US bank, Wise) rather than a thin chat layer — with a credible fintech-focused lead (Arthur Ventures) and continuing YC/Gradient Ventures backing; the 13% accuracy claim and exact customer identities are company-reported and unverified, but the deployment breadth is a stronger evidence bar than most seed/Series A fintech picks logged so far.",
+    last_updated: "2026-12-07"
+  },
+  {
+    id: "legion-health",
+    name: "Legion Health",
+    category: "vertical-saas-ai-native",
+    category_label: "Vertical SaaS — AI-native",
+    subcategory: "Healthcare — AI-native psychiatric / mental-health virtual clinic",
+    stage: "Series A",
+    website: "https://legionhealth.com",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Yash Patel (co-founder/CEO), Arthur MacWaters (co-founder/President), Daniel Wilson (co-founder/CTO); founded 2021, YC S21 batch, San Francisco.",
+    product_wedge: "AI-native virtual psychiatric clinic (platform 'Northstar') accepting Medicare and commercial insurance; company states it is the first ever to receive regulatory authorization allowing AI to prescribe psychiatric medications, with an AI-driven prescription-renewal pilot in Utah targeted for end of 2026 — autonomous clinical execution with disclosed regulatory/liability engagement, not an ambient note-taker.",
+    funding_history: [
+      { date: "2026-12-02", event: "$17M Series A", valuation: null, lead: "Nava Ventures", other_investors: "Y Combinator, Alumni Ventures, several founder-angels; total funding now $23M+" }
+    ],
+    disclosed_traction: [
+      { date: "2026-12", metric: "ARR", value: "$5M+ ARR per the company's own YC job postings — company-reported, not independently verified" },
+      { date: "2026-12", metric: "regulatory milestone", value: "Company states it is the first company ever authorized to let AI prescribe psychiatric medications (Utah pilot) — not independently verified by a third party in sources found" }
+    ],
+    qualitative_signal: [
+      { date: "2026-12-02", note: "Nava Ventures partner Freddie Martignetti joined the board; round first reported by Axios." }
+    ],
+    thesis_fit: "High — owns the full clinical workflow (intake through prescribing) in a regulated, data-rich vertical; the Utah AI-prescribing pilot is genuine autonomous execution with real accountability exposure, exactly the shift theses.md flags as the next 18-month frontier for vertical AI-native healthcare.",
+    verdict: "watch",
+    verdict_rationale: "The AI-prescribing regulatory milestone is a rare, concrete liability-bearing autonomy signal — most healthcare AI in this tracker is still assistive (ambient notes, RCM, scheduling); combined with a fresh Nava Ventures-led round and disclosed $5M+ ARR, this is a differentiated and well-evidenced pick, though the regulatory-authorization claim itself is company-stated and not yet corroborated by an independent source.",
+    last_updated: "2026-12-07"
+  },
+  {
+    id: "stitchstudio",
+    name: "StitchStudio",
+    category: "vertical-saas-ai-native",
+    category_label: "Vertical SaaS — AI-native",
+    subcategory: "Insurance — AI agents for carrier/broker back-office workflows",
+    stage: "Series A",
+    website: "https://stitchstudio.com",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Santoash Rajaram (founder, now Chief Product & Technology Officer) and Karan Mishra (CEO, joined Jul 2025; 20+ years in insurance transformation across carriers, TPAs, and brokers).",
+    product_wedge: "Role-aware, pre-trained AI agents embedded directly into carrier and broker systems, mirroring specific steps in the insurance value chain (e.g., producer contracting) rather than a generic chat layer — positioned explicitly to move insurance AI 'from pilot into production.'",
+    funding_history: [
+      { date: "2025-07", event: "$3M seed", valuation: null, lead: "ManchesterStory, BrokerTech Fund" },
+      { date: "2026-11-11", event: "$8M financing round", valuation: null, lead: "Voyager Capital", other_investors: "Lookout Ventures, Grit Capital Partners; ManchesterStory and BrokerTech Fund continued; total funding ~$11M" }
+    ],
+    disclosed_traction: [
+      { date: "2026-11", metric: "named customers", value: "M3 Insurance, Heffernan Insurance Brokers, Fidelity Life, InstaBrain, Frank Winston Crum Insurance" },
+      { date: "2026-11", metric: "efficiency", value: "Producer-contracting turnaround cut from 23+ days to same-day, per company" }
+    ],
+    qualitative_signal: [
+      { date: "2025-07", note: "Operator CEO Karan Mishra joined to scale production deployment, succeeding founder Santoash Rajaram as CEO (Rajaram remains Chief Product & Technology Officer)." }
+    ],
+    thesis_fit: "Moderate-to-high — embedded, role-specific agents inside real carrier/broker systems with named logos and a dated efficiency metric (23 days to same-day) fit theses.md's 'proprietary workflow access + evidence of autonomous execution' cue; the producer-contracting/broker-ops niche is distinct from the underwriting- and claims-focused insurance picks already logged, though insurance overall is now a crowded vertical in this tracker.",
+    verdict: "watch",
+    verdict_rationale: "Real named carriers/brokers and a concrete dated efficiency number (23+ days → same-day) are stronger evidence than most seed-stage insurance picks, and the producer-contracting/back-office niche doesn't directly overlap with this tracker's underwriting- or claims-focused insurance entries (Sixfold, Federato, Pace, Axle); flagged because insurance generally is now a crowded vertical here — watch for whether the niche stays differentiated as the company scales.",
+    last_updated: "2026-12-07"
+  },
+  {
+    id: "fragment",
+    name: "Fragment",
+    category: "agent-infrastructure",
+    category_label: "Agent infrastructure",
+    subcategory: "Security/governance — financial controls & guardrails for AI agents",
+    stage: "Series A",
+    website: "https://fragment.dev",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Thomas Neckel (co-founder/CEO); co-founder/CTO identity is reported inconsistently across sources (Omi Chowdhury per 2024 coverage vs. Varun Mohan per 2026 coverage) — flagged for next update. Founded 2021, based in New York.",
+    product_wedge: "A ledger/database API plus an accounting-controls layer giving AI agents the awareness and correctness guarantees to directly handle billing, payments, and accounting — targets a named, concrete production failure mode (agents mishandling company money) rather than shipping a generic agent framework.",
+    funding_history: [
+      { date: "2024-07", event: "~$9M raised (earlier round)", valuation: null, lead: "unconfirmed" },
+      { date: "2026-10-14", event: "$12M Series A", valuation: null, lead: "FirstMark", other_investors: "BoxGroup; total funding ~$23M" }
+    ],
+    disclosed_traction: [
+      { date: "2026-10", metric: "named customers", value: "Ramp, BILL, Whop per the company's own site; one secondary source also lists ~50-60 paying customers including Pleo, AtoB, Nomos — unconfirmed" }
+    ],
+    qualitative_signal: [
+      { date: "2026-10-14", note: "FirstMark partner Adam Nelson described Fragment as a harness with the 'awareness, controls, and correctness' needed to build and run internet-scale financial systems operated by agents." }
+    ],
+    thesis_fit: "Moderate — solves a named, concrete production failure mode (agents mishandling money) with real paying fintech customers, matching theses.md's 'boring systems software for a new runtime' wedge; but agent security/governance is now one of the most heavily logged agent-infra sub-clusters in this tracker (7 prior entries: Zenity, Onyx Security, WitnessAI, Straiker, Hush Security, HelmGuard, Geordie AI), so clear differentiation from that crowd matters.",
+    verdict: "watch",
+    verdict_rationale: "Named, recognizable fintech customers (Ramp, BILL, Whop) using it in production is stronger evidence than most of this tracker's guardrails cluster, and the wedge — financial-ledger correctness for agents, not generic identity/permissions — is genuinely distinct from the identity- and runtime-security-focused peers already logged; watch given real usage, but founder/CTO facts need confirming and the broader sub-category is crowded.",
+    last_updated: "2026-12-07"
+  },
+  {
+    id: "fazeshift",
+    name: "Fazeshift",
+    category: "ai-native-fintech",
+    category_label: "AI-native fintech",
+    subcategory: "Finance back-office — AI agents for accounts receivable (collections, cash application, dispute resolution)",
+    stage: "Series A",
+    website: "https://fazeshift.com",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Caitlin Leksana (co-founder/CEO; previously CEO of a crypto marketing-automation startup) and Timmy Galvin (co-founder/CTO; MIT CS background, former nuclear submarine officer) — Harvard MBA classmates.",
+    product_wedge: "AI agents that autonomously execute accounts-receivable work end-to-end — collecting payments, applying cash, resolving disputes, and handling AR email threads — connected directly to ERPs, banks, inboxes, and customer portals; stated ambition is to become the operating system for the entire finance function.",
+    funding_history: [
+      { date: "2025-01-07", event: "$4M seed", valuation: null, lead: "Gradient" },
+      { date: "2026-05-07", event: "$17M Series A", valuation: null, lead: "F-Prime", other_investors: "Gradient, Y Combinator, Wayfinder, Pioneer Fund, Ritual Capital; total funding $22M" },
+      { date: "2026-08-11", event: "Strategic investment (amount undisclosed)", valuation: null, lead: "Amex Ventures" }
+    ],
+    disclosed_traction: [
+      { date: "2026-11", metric: "ARR / customer count", value: "Not disclosed in public sources found" },
+      { date: "2026-11", metric: "vertical focus", value: "Serves construction, logistics, staffing, and manufacturing customers per the company site; SOC 2 Type II certified" }
+    ],
+    qualitative_signal: [
+      { date: "2026-08-11", note: "Amex Ventures' strategic investment was framed as helping Fazeshift expand its agentic platform beyond accounts receivable toward a broader CFO suite." }
+    ],
+    thesis_fit: "Low-to-moderate — theses.md's fintech high-fit cue is AI sitting at a regulated decision point (underwriting/risk/execution/compliance); Fazeshift automates a back-office cash-collections workflow rather than a regulated financial decision, closer to vertical-SaaS back-office automation than the fintech thesis's core wedge, and no ARR or customer-count figures are disclosed despite two rounds plus a strategic follow-on.",
+    verdict: "revisit",
+    verdict_rationale: "A credible investor syndicate (F-Prime, Gradient, Y Combinator) and a strategic follow-on from Amex Ventures signal real commercial momentum, and the construction/logistics/staffing/manufacturing focus gives it a concrete niche — but AR collections/cash-application sits one step removed from theses.md's regulated-decision-point fintech core, and zero disclosed revenue or customer count after $22M+ raised keeps this a revisit rather than a watch.",
+    last_updated: "2026-12-07"
   }
 ];

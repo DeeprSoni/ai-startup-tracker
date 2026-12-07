@@ -1,6 +1,6 @@
-# Company Tracker — 143 companies
+# Company Tracker — 148 companies
 
-Full structured records live in WorkNode (source of truth — each has a dated changelog you can extend over time). This file is a quick-reference mirror, last synced 2026-11-30.
+Full structured records live in WorkNode (source of truth — each has a dated changelog you can extend over time). This file is a quick-reference mirror, last synced 2026-12-07.
 
 | Company | Category | Stage | Last valuation | Latest disclosed ARR | Verdict |
 |---|---|---|---|---|---|
@@ -148,6 +148,11 @@ Full structured records live in WorkNode (source of truth — each has a dated c
 | [Pliant](https://getpliant.com) | AI-native fintech — agentic B2B payments infrastructure | Series C | unconfirmed | $100M+ ARR (Nov 2026, company-reported) | Watch — regulated card-issuing rail opened to AI agents via MCP, strong ARR and fintech-focused syndicate |
 | [Firmly](https://firmly.ai) | AI-native fintech — agentic commerce/merchant checkout integration | Series A | unconfirmed | n/a (no ARR/customers disclosed; JPMorgan Payments & Mastercard strategic backers) | Revisit — strong strategic backing, but wedge is checkout integration, not a regulated decision point |
 | [Mural (Mural Pay)](https://muralpay.com) | AI-native fintech — agentic payments/stablecoin treasury infra | Series A | unconfirmed | n/a ($2.1B payments processed per company; clients Deel, Opera) | Watch — real funds-custody/movement wedge and processed volume, Tether-led on the "bot economy" thesis |
+| [Arva AI](https://arva.ai) | AI-native fintech — bank compliance/back-office AI agents | Series A | unconfirmed | n/a ($20M Series A Nov 2026; deployments at a top-10 US bank, Wise, no ARR disclosed) | Watch — clearest regulated-decision-point fit this week, real named-tier bank/fintech deployments |
+| [Legion Health](https://legionhealth.com) | Vertical SaaS AI-native — healthcare (AI-native psychiatric virtual clinic) | Series A | unconfirmed | $5M+ ARR (company-reported, Dec 2026) | Watch — rare liability-bearing autonomy signal (first-ever AI psychiatric-prescribing authorization claimed), Nava Ventures-led |
+| [StitchStudio](https://stitchstudio.com) | Vertical SaaS AI-native — insurance (carrier/broker back-office agents) | Series A | unconfirmed | n/a ($8M round Nov 2026; producer contracting 23 days → same-day per company) | Watch — differentiated broker-ops niche vs. this tracker's underwriting/claims insurance picks |
+| [Fragment](https://fragment.dev) | Agent infrastructure — security/governance (financial controls for AI agents) | Series A | unconfirmed | n/a ($12M Series A Oct 2026; named customers Ramp, BILL, Whop) | Watch — distinct financial-correctness wedge in an otherwise crowded guardrails sub-cluster |
+| [Fazeshift](https://fazeshift.com) | AI-native fintech — accounts receivable automation | Series A | unconfirmed | n/a ($22M total raised + Amex Ventures strategic follow-on; no ARR/customers disclosed) | Revisit — real investor momentum, but AR collections sits one step removed from a regulated decision point |
 
 **Note on the observability/eval sub-category:** 3 comparable companies (Langfuse, Helicone, Galileo) were acquired in 2026 (by ClickHouse, Mintlify, and Cisco respectively). Braintrust and Arize AI are being tracked as the two most likely independent survivors — worth flagging as a risk in any future memo on either.
 
@@ -294,6 +299,11 @@ To pull the latest full record for any company, query WorkNode by record id:
 - Agave — `rec:01M837R439ZP9XX3XJ4DYWTZ5V`
 - Griffin — `rec:01M837RDY5RCWYH4V99ZNTKGAT`
 - Collective — `rec:01M837RRH7SGQ2WMJVRN7QS2TN`
+- Arva AI — `rec:01M97991KQRMFGE0SBY1Q3P0ZR`
+- Legion Health — `rec:01M97999VQ088Z564RFWBXW9NV`
+- StitchStudio — `rec:01M9799J7QBP7WFTKN0ZZZ465H`
+- Fragment — `rec:01M9799VD2RZNNH0T2TPMX7DRV`
+- Fazeshift — `rec:01M979A4AVGCQK8ERB8K1WA7XJ`
 
 ## How to update a company over time
 
