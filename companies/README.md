@@ -1,6 +1,6 @@
-# Company Tracker — 148 companies
+# Company Tracker — 153 companies
 
-Full structured records live in WorkNode (source of truth — each has a dated changelog you can extend over time). This file is a quick-reference mirror, last synced 2026-12-07.
+Full structured records live in WorkNode (source of truth — each has a dated changelog you can extend over time). This file is a quick-reference mirror, last synced 2026-12-14.
 
 | Company | Category | Stage | Last valuation | Latest disclosed ARR | Verdict |
 |---|---|---|---|---|---|
@@ -153,6 +153,11 @@ Full structured records live in WorkNode (source of truth — each has a dated c
 | [StitchStudio](https://stitchstudio.com) | Vertical SaaS AI-native — insurance (carrier/broker back-office agents) | Series A | unconfirmed | n/a ($8M round Nov 2026; producer contracting 23 days → same-day per company) | Watch — differentiated broker-ops niche vs. this tracker's underwriting/claims insurance picks |
 | [Fragment](https://fragment.dev) | Agent infrastructure — security/governance (financial controls for AI agents) | Series A | unconfirmed | n/a ($12M Series A Oct 2026; named customers Ramp, BILL, Whop) | Watch — distinct financial-correctness wedge in an otherwise crowded guardrails sub-cluster |
 | [Fazeshift](https://fazeshift.com) | AI-native fintech — accounts receivable automation | Series A | unconfirmed | n/a ($22M total raised + Amex Ventures strategic follow-on; no ARR/customers disclosed) | Revisit — real investor momentum, but AR collections sits one step removed from a regulated decision point |
+| [Runlayer](https://www.runlayer.com) | Agent infrastructure — security/governance (agent access control) | Series B | $850M (Dec 2026) | n/a (no ARR/customer count disclosed; reportedly won head-to-head vs. large security vendors) | Watch — 3 rounds/~$131M in 12mo with personal backing from Nadella and Suleyman, but a crowded guardrails sub-cluster |
+| [Petual](https://petual.ai) | Vertical SaaS AI-native — internal audit/SOX compliance agents | Series A | unconfirmed | n/a (50+ customers incl. Fortune 500, Dec 2026; no ARR disclosed) | Watch — 2 top-tier-led rounds in 8 months, differentiated regulated-back-office niche |
+| Ancep (website unconfirmed) | Vertical SaaS AI-native — insurance (broker placement of overlooked small risks) | Pre-seed/Seed | unconfirmed | n/a ($8.5M seed Nov 2026; named customers in 3 geos, no ARR disclosed) | Revisit — differentiated niche and real production use, but founder identity/website unconfirmed, very early |
+| [Valon](https://valon.com) | Vertical SaaS AI-native — AI-native mortgage loan servicing | Series D | $2.3B (Oct 2026) | n/a (Carrington adopted ValonOS at scale; company claims ~1 in 6 US mortgages) | Watch — valuation doubled in 2yr, regulated/data-rich back-office exactly matching the vertical SaaS thesis |
+| [Fuse](https://www.fusefinance.com) | AI-native fintech — AI-native loan origination/underwriting (credit unions) | Series A | unconfirmed | n/a ($25M Series A Mar 2026; 100+ financial institutions, on-demand AI underwriters live) | Watch — real underwriting-decision product in production, but overlaps directly with Casca's niche |
 
 **Note on the observability/eval sub-category:** 3 comparable companies (Langfuse, Helicone, Galileo) were acquired in 2026 (by ClickHouse, Mintlify, and Cisco respectively). Braintrust and Arize AI are being tracked as the two most likely independent survivors — worth flagging as a risk in any future memo on either.
 

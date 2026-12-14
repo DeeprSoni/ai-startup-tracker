@@ -3922,5 +3922,139 @@ window.COMPANIES = [
     verdict: "revisit",
     verdict_rationale: "A credible investor syndicate (F-Prime, Gradient, Y Combinator) and a strategic follow-on from Amex Ventures signal real commercial momentum, and the construction/logistics/staffing/manufacturing focus gives it a concrete niche — but AR collections/cash-application sits one step removed from theses.md's regulated-decision-point fintech core, and zero disclosed revenue or customer count after $22M+ raised keeps this a revisit rather than a watch.",
     last_updated: "2026-12-07"
+  },
+  {
+    id: "runlayer",
+    name: "Runlayer",
+    category: "agent-infrastructure",
+    category_label: "Agent infrastructure",
+    subcategory: "Security/governance — enterprise AI agent access control & visibility",
+    stage: "Series B",
+    website: "https://www.runlayer.com",
+    socials: { twitter: "https://x.com/runlayer", linkedin: "https://www.linkedin.com/company/runlayer/" },
+    founding_team: "Andrew Berman (co-founder/CEO; previously Staff AI Engineer at Zapier), with co-founders Tal Peretz and Vitor Balocco (Chief Architect) — per Felicis portfolio page; third-party sources disagree slightly on name spelling and HQ (SF vs. NYC+SF).",
+    product_wedge: "An enterprise control layer that governs what AI agents can access and do, and gives security/IT teams visibility into agent-driven workflows across tools and models — a named, concrete production failure mode (ungoverned agent access) rather than a generic framework.",
+    funding_history: [
+      { date: "2025-11", event: "~$11M seed", valuation: null, lead: "unconfirmed" },
+      { date: "2026-06-25", event: "$30M Series A", valuation: null, lead: "unconfirmed" },
+      { date: "2026-12-10", event: "$90M Series B", valuation: 850, lead: "ICONIQ", other_investors: "Headline (new); Khosla Ventures, Felicis (returning); personal investment from Satya Nadella and Mustafa Suleyman; angels from Anthropic, OpenAI, Datadog; total funding ~$131-132M across 3 rounds in ~12 months" }
+    ],
+    disclosed_traction: [
+      { date: "2026-12", metric: "ARR / customer count", value: "Not disclosed in public sources found" },
+      { date: "2026-12", metric: "competitive signal", value: "ICONIQ reported Runlayer was chosen over unnamed large security vendors in hands-on enterprise evaluations, per TechCrunch" }
+    ],
+    qualitative_signal: [
+      { date: "2026-12-10", note: "Third financing in ~12 months (seed → Series A → Series B) with personal investment from Microsoft's Satya Nadella and Microsoft AI's Mustafa Suleyman — unusually direct signal from incumbent AI leadership, though TechCrunch notes agent governance/security is now a crowded field." }
+    ],
+    thesis_fit: "High — solves a named, concrete production failure mode (agent access control and visibility) rather than a generic agent builder; matches theses.md's 'systems software for a new runtime' wedge. No disclosed ARR or customer count tempers the fit score.",
+    verdict: "watch",
+    verdict_rationale: "Three rounds in a year and direct personal backing from Nadella and Suleyman are a strong, unusual signal, and the reported head-to-head win over larger security vendors suggests real enterprise pull — but this tracker already logs a dense cluster of agent security/governance plays (Zenity, Arcade, Onyx Security, WitnessAI, Straiker, Hush Security, HelmGuard, Geordie AI, Fragment), and Runlayer discloses no ARR or customer count, so watch rather than a stronger call pending differentiation evidence.",
+    last_updated: "2026-12-14"
+  },
+  {
+    id: "petual",
+    name: "Petual",
+    category: "vertical-saas-ai-native",
+    category_label: "Vertical SaaS — AI-native",
+    subcategory: "Financial back-office — AI agents for internal audit & SOX compliance testing",
+    stage: "Series A",
+    website: "https://petual.ai",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Snir Kodesh (founder/CEO); team includes Eliot Walker (CTO), David Coulombe (VP of Audit & Chief Audit Executive) and Tobias Warfield (Head of Engineering), per a startup-profile aggregator — not yet independently confirmed against the company's own site.",
+    product_wedge: "AI agents that automate control testing for internal audit and Sarbanes-Oxley (SOX) compliance teams — agents prepare tests and supporting workpapers with conclusions linked to underlying evidence, with human auditors reviewing and signing off; roadmap extends into risk assessment, audit planning, remediation and retesting.",
+    funding_history: [
+      { date: "2026-04-23", event: "$20M seed", valuation: null, lead: "a16z", other_investors: "First Round Capital, Cowboy Ventures, Elad Gil" },
+      { date: "2026-12-01", event: "$25M Series A", valuation: null, lead: "ICONIQ", other_investors: "a16z, First Round Capital, Cowboy Ventures (continued); total funding ~$45M" }
+    ],
+    disclosed_traction: [
+      { date: "2026-12", metric: "named customers", value: "50+ companies including Fortune 500 enterprises (count disclosed; names not disclosed)" }
+    ],
+    qualitative_signal: [
+      { date: "2026-12-01", note: "Second financing within 8 months (seed → Series A), both rounds led by top-tier funds (a16z, then ICONIQ) — fast investor conviction for a regulated back-office niche." }
+    ],
+    thesis_fit: "High — internal audit/SOX control testing is a regulated, compliance-heavy workflow where proprietary access to a company's audit evidence and workpapers is the moat; agents doing the testing (not just assisting) with human sign-off matches theses.md's 'software that does' cue, and 50+ customers incl. Fortune 500 in under a year of revenue is a real traction signal.",
+    verdict: "watch",
+    verdict_rationale: "Two rounds in 8 months from top-tier funds plus a disclosed 50+ customer count (including Fortune 500 names, even if unnamed) is more evidence than most seed/Series A vertical picks in this tracker get this early; audit/SOX is also a distinct regulated niche not yet covered elsewhere in this tracker (closest is Fazeshift's AR back-office, a different workflow) — worth tracking closely as a differentiated regulated-back-office pick.",
+    last_updated: "2026-12-14"
+  },
+  {
+    id: "ancep",
+    name: "Ancep",
+    category: "vertical-saas-ai-native",
+    category_label: "Vertical SaaS — AI-native",
+    subcategory: "Insurance — AI agents for commercial broker placement of overlooked/smaller risks",
+    stage: "Pre-seed/Seed",
+    website: "unconfirmed",
+    socials: { twitter: "unconfirmed", linkedin: "https://uk.linkedin.com/in/gagan-khurana" },
+    founding_team: "Gagan Khurana (co-founder/CEO) and Jake Turner (co-founder/CTO), reportedly met at Oxford and previously worked together at Scope AI; team includes former execs from Aon and Marsh plus operators from Google DeepMind, OpenAI and Anthropic, per secondary coverage — founder names and bios not yet confirmed against an official company source.",
+    product_wedge: "AI agents that handle commercial-insurance placement work brokers often skip because it's uneconomical at small deal sizes — processing client submissions, preparing brokerage documents, and contacting insurers for terms via email/portal/API, with authorized human brokers retaining binding responsibility and reviewing agent output before it takes effect.",
+    funding_history: [
+      { date: "2026-11-10", event: "$8.5M seed", valuation: null, lead: "Creandum", other_investors: "Kleiner Perkins, Vicus Ventures; angels incl. Christa Davies (former Aon CFO) and operators from OpenAI, Anthropic, Google DeepMind" }
+    ],
+    disclosed_traction: [
+      { date: "2026-11", metric: "named customers", value: "ACIC Financial Advisory (Austria), a top-10 UK insurance broker, and the specialty-insurance division of a major US broker (per company/press claims, not independently verified)" }
+    ],
+    qualitative_signal: [
+      { date: "2026-11-10", note: "Positioned explicitly around the 'overlooked small-risk' niche within commercial broking — a distinct sub-segment from the underwriting- and claims-automation insurance picks already logged in this tracker." }
+    ],
+    thesis_fit: "Moderate-to-high — real, named production usage (not a pilot) inside broker workflows, with human brokers retaining binding authority, fits theses.md's vertical SaaS cue of autonomous execution inside a regulated workflow; thin fit evidence given no disclosed ARR/policy volume and a very early, barely-named founding team.",
+    verdict: "revisit",
+    verdict_rationale: "Named production customers across three geographies at pre-seed/seed is a genuinely strong early signal, and the 'overlooked small-risk placement' niche is differentiated from this tracker's other insurance entries (Sixfold, Federato, Pace, Axle, StitchStudio) — but founder identities and even a company website could not be confirmed from public sources, no revenue or policy-volume figures are disclosed, and the round is very early; revisit once basic facts (team, site, usage scale) are independently confirmable.",
+    last_updated: "2026-12-14"
+  },
+  {
+    id: "valon",
+    name: "Valon",
+    category: "vertical-saas-ai-native",
+    category_label: "Vertical SaaS — AI-native",
+    subcategory: "Financial services back-office — AI-native mortgage loan servicing platform",
+    stage: "Series D",
+    website: "https://valon.com",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Andrew Wang (co-founder/CEO; ex-Goldman Sachs and Soros Fund Management, where he invested in mortgage assets), with co-founders Jon Hsu (Head of Engineering) and Linda Du (COO) per Valon's own leadership page; earlier press (2019-2021) also names Eric Chiang as a co-founder — lineup change over time not confirmed. Founded 2019.",
+    product_wedge: "ValonOS, an AI-native platform for mortgage loan servicing (payment processing, escrow administration, delinquency/loss-mitigation workflows, investor reporting) built to replace legacy mainframe-era servicing systems at large servicers — the founders first proved the model by running their own licensed mortgage-servicing business before selling the platform to other servicers.",
+    funding_history: [
+      { date: "2021-02", event: "$50M Series A", valuation: null, lead: "a16z", other_investors: "Jefferies" },
+      { date: "2021-11", event: "$43.9M Series B", valuation: 590, lead: "Starwood Capital Group", other_investors: "Freedom Mortgage" },
+      { date: "2024-10", event: "$100M Series C", valuation: 1100, lead: "WestCap" },
+      { date: "2026-10-05", event: "$150M Series D", valuation: 2300, lead: "Ribbit Capital", other_investors: "a16z (continued); total funding reported $347-500M across sources, unresolved" }
+    ],
+    disclosed_traction: [
+      { date: "2026-08", metric: "qualitative milestone", value: "Carrington Mortgage Services completed acquisition of Valon Mortgage (the servicing business) and adopted ValonOS as its core platform; combined book expected to approach ~2M loans (company claim)" },
+      { date: "2026-10", metric: "scale claim", value: "Company states ValonOS now powers roughly 1 in 6 U.S. mortgages — not independently verified" }
+    ],
+    qualitative_signal: [
+      { date: "2026-10-05", note: "Valuation roughly doubled from $1.1B (Oct 2024) to $2.3B (Oct 2026) as large servicers move off mainframe systems onto ValonOS, per National Mortgage News framing this as competitive pressure on incumbents ICE and Sagent." }
+    ],
+    thesis_fit: "High — mortgage servicing is a heavily regulated (CFPB/RESPA), data-rich financial-services back office that a horizontal platform can't easily replicate; ValonOS actually executes servicing operations (not just assists), and the founders proving the model by operating their own licensed servicer before productizing is a strong, hard-to-replicate moat-building sequence.",
+    verdict: "watch",
+    verdict_rationale: "A valuation step-up from $1.1B to $2.3B in two years plus a real-world proof point (Carrington adopting ValonOS at scale after acquiring Valon's servicing book) is credible evidence of product-market fit in a regulated, data-rich vertical exactly matching theses.md's cue — flagged as vertical SaaS rather than core fintech since the wedge is workflow execution/back-office automation rather than a regulated underwriting/risk decision point, but the regulatory moat and autonomous-execution evidence are real.",
+    last_updated: "2026-12-14"
+  },
+  {
+    id: "fuse",
+    name: "Fuse",
+    category: "ai-native-fintech",
+    category_label: "AI-native fintech",
+    subcategory: "Lending infrastructure — AI-native loan origination & underwriting for credit unions/community lenders",
+    stage: "Series A",
+    website: "https://www.fusefinance.com",
+    socials: { twitter: "unconfirmed", linkedin: "unconfirmed" },
+    founding_team: "Andres Klaric and Marc Escapa (co-founders); previously built an automotive-lending startup together before pivoting to rebuild loan origination systems (LOS) with LLMs. Founded 2020, based in New York.",
+    product_wedge: "An AI-native loan origination and underwriting platform for credit unions, community banks and finance companies, covering the full loan lifecycle (application intake, underwriting decisions under each institution's own credit policy, approval, disbursement, account opening) — ships an on-demand 'AI loan underwriters' product that makes real lending decisions without requiring a core-system migration, plus a free AI-generated point-of-sale and a 'Rescue Fund' subsidizing credit unions out of legacy vendor contracts.",
+    funding_history: [
+      { date: "2026-03-16", event: "$25M Series A", valuation: null, lead: "Footwork", other_investors: "Primary Venture Partners, NextView Ventures, Commerce Ventures, Clocktower, FJ Labs; total funding ~$25M+" }
+    ],
+    disclosed_traction: [
+      { date: "2026-08", metric: "named customers", value: "100+ financial institutions (banks, credit unions, consumer lenders); Navatros (Ohio Credit Union League's lending-tech arm) selected Fuse as statewide lending platform partner after a year of diligence" },
+      { date: "2026-03", metric: "qualitative", value: "Addresses 4,600+ US credit unions per TechCrunch; Rescue Fund doubled from $5M to $10M by ~Feb-Mar 2026 on demand" }
+    ],
+    qualitative_signal: [
+      { date: "2026-08", note: "Launched on-demand AI loan underwriters explicitly marketed to cover nights/weekends/peak volume 'at half the staffing cost' — a direct, named production use case (underwriting decisions) rather than an assistive tool." }
+    ],
+    thesis_fit: "High — AI sits directly at a regulated decision point (loan underwriting under each institution's credit policy, subject to adverse-action-notice and fair-lending rules), the target market (credit unions on aging legacy LOS) is underserved by horizontal platforms, and repeat founders with real production usage (100+ institutions) support the fit; tempered by direct product overlap with Casca, already logged as this tracker's second-best fintech fit.",
+    verdict: "watch",
+    verdict_rationale: "An actual underwriting-decision product in production at 100+ institutions, backed by a credible seed-to-Series-A syndicate, is strong evidence for theses.md's core fintech wedge (AI at a regulated decision point) — but Fuse's AI-native-LOS positioning directly overlaps with Casca (already watched in this tracker) and reportedly Glide, so differentiation going forward (credit-union-specific GTM, free POS, Rescue Fund) is the thing to monitor rather than the underlying thesis fit, which is solid.",
+    last_updated: "2026-12-14"
   }
 ];
